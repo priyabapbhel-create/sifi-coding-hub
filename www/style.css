@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080d1c;
+  color: #edf5ff;
+  font-family: Arial, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 6%;
+  background: #0c1426;
+  border-bottom: 1px solid #20304c;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: bold;
+  color: #40c8ff;
+}
+
+.brand span {
+  color: white;
+}
+
+.status {
+  color: #52e6ae;
+  font-size: 11px;
+}
+
+.container {
+  width: 92%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.welcome {
+  padding: 45px 0;
+}
+
+.eyebrow {
+  color: #42caff;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+h1 {
+  font-size: clamp(32px, 7vw, 55px);
+}
+
+.welcome p {
+  color: #9aabc5;
+}
+
+.tools {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+}
+
+.tools button {
+  min-height: 100px;
+  padding: 18px;
+  color: white;
+  background: #111d33;
+  border: 1px solid #263d60;
+  border-radius: 14px;
+  font-size: 15px;
+  text-align: left;
+}
+
+.tools button:active {
+  border-color: #40c8ff;
+  background: #172944;
+}
+
+.workspace {
+  margin-top: 35px;
+  padding: 22px;
+  background: #101b30;
+  border: 1px solid #263d60;
+  border-radius: 15px;
+  min-height: 150px;
+}
+
+.workspace p {
+  color: #9aabc5;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 10px;
+  color: #7789a5;
+}
+
+@media (min-width: 750px) {
+  .tools {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
